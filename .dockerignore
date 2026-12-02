@@ -1,0 +1,38 @@
+# Control de versiones
+.git
+.gitignore
+
+# Entorno virtual (la imagen tiene su propio Python)
+venv/
+.venv/
+
+# Python compilado
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Base de datos local
+db.sqlite3
+db.sqlite3-journal
+
+# Secretos y configuración local
+.env
+
+# Estáticos generados
+staticfiles/
+media/
+
+# Configuración de Docker (no se copia a la imagen)
+docker-compose.yml
+Dockerfile
+.dockerignore
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# Logs y docs
+*.log
+*.md
